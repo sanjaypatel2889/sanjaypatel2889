@@ -1,8 +1,8 @@
 <h1 align="center">Hi 👋, I'm Sriram Sanjay</h1>
-<h3 align="center">AI/ML Engineer | Generative AI | LLMOps</h3>
+<h3 align="center">AI/ML Engineer | Data Analyst |</h3>
 
 <p align="center">
-  <a href="https://linkedin.com/in/sanjay"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
+  <a href="https://www.linkedin.com/in/sanjaypatel2989/"
   <a href="mailto:21.68sanjay@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/></a>
   <a href="https://github.com/sanjaypatel2889"><img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white"/></a>
 </p>
